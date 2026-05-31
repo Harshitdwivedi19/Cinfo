@@ -1,0 +1,13 @@
+bs4
+langchain
+langchain_community
+asyncio
+aiohttp
+langchain_groq
+dotenv
+ipykernel
+groq
+langchain-core
+selenium
+unstructured
+pandas
