@@ -1,5 +1,5 @@
-# Web Content Extraction and Structured Data Extraction using LangChain
-
+# Custom Information
+Web Content Extraction and Structured Data Extraction using LangChain
 ## Overview
 
 This project extracts information from web pages and converts unstructured webpage content into structured data using LangChain, Groq LLMs, Pydantic models, and Pandas.
