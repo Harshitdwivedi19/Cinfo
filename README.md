@@ -21,7 +21,7 @@ The application:
 * Structured output extraction using Pydantic
 * LLM-powered information extraction
 * Automatic conversion to DataFrame
-* Export results to CSV and Excel
+* Export results to CSV
 * Easily customizable extraction schema
 
 ---
@@ -34,7 +34,6 @@ The application:
 * Pydantic
 * Pandas
 * BeautifulSoup4
-* Selenium (Optional)
 
 ---
 
@@ -89,17 +88,6 @@ df = pd.DataFrame(
 df.to_excel("directors.xlsx", index=False)
 ```
 
----
-
-## Example Output
-
-| Name_of_director        | year_of_joining | Name_of_designation    | Name_of_company |
-| ----------------------- | --------------- | ---------------------- | --------------- |
-| Vijay Shekhar Sharma    | N/A             | Chairman, MD & CEO     | Paytm           |
-| Ashit Ranjit Lilani     | N/A             | Independent Director   | Paytm           |
-| Ravi Chandra Adusumalli | N/A             | Non-Executive Director | Paytm           |
-
----
 
 ## Installation
 
@@ -139,18 +127,6 @@ python-dotenv
 openpyxl
 ```
 
----
-
-## Use Cases
-
-* Corporate leadership extraction
-* Board of directors analysis
-* Company profile generation
-* Lead generation
-* Automated data collection
-* Web-based information extraction pipelines
-
----
 
 ## Future Improvements
 
